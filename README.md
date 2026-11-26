@@ -23,10 +23,10 @@ PROCEDURE:
 9. After finishing the sketch , switch to drawing modesto plot the sketch in ISO standard.
 10. The finished model will be like this:
 
-##OUTPUT:
+OUTPUT:
 <img width="1920" height="1080" alt="Screenshot (24)" src="https://github.com/user-attachments/assets/b5788e45-38bd-4604-9a11-ace8c6b5d8f5" />
 
-##SKETCH:
+SKETCH:
 <img width="1224" height="864" alt="image_84ccbb19" src="https://github.com/user-attachments/assets/797e0570-4b79-408c-8ab0-87b6d7827172" />
 
 
